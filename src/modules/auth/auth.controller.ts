@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
-import { sendSuccess } from "../../utils/response";
-import { authService } from "./auth.service";
+import { sendSuccess } from "../../utils/response.js";
+import { authService } from "./auth.service.js";
 
 export const authController = {
   async signup(req: Request, res: Response): Promise<void> {

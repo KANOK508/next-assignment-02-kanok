@@ -1,13 +1,13 @@
-import { pool, withTransaction } from "../../config/db";
-import type { AuthUser } from "../../types";
-import { AppError } from "../../utils/AppError";
-import { validate } from "../../utils/validate";
-import { eventRepository, type EventRow } from "./event.repository";
+import { pool, withTransaction } from "../../config/db.js";
+import type { AuthUser } from "../../types/index.js";
+import { AppError } from "../../utils/AppError.js";
+import { validate } from "../../utils/validate.js";
+import { eventRepository, type EventRow } from "./event.repository.js";
 import {
   searchSchema,
   updateEventSchema,
   type CreateEventInput,
-} from "./event.validation";
+} from "./event.validation.js";
 
 const loadOwnedEvent = async (id: number, user: AuthUser): Promise<EventRow> => {
   const event = await eventRepository.findById(pool, id);

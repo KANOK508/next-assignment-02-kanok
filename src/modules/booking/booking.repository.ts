@@ -1,4 +1,4 @@
-import type { Db } from "../../config/db";
+import type { Db } from "../../config/db.js";
 
 export type BookingStatus = "confirmed" | "cancelled";
 

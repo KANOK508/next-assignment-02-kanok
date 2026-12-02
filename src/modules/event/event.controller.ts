@@ -1,8 +1,8 @@
 import type { Request, Response } from "express";
-import { getUser } from "../../utils/getUser";
-import { parseId } from "../../utils/parseId";
-import { sendSuccess } from "../../utils/response";
-import { eventService } from "./event.service";
+import { getUser } from "../../utils/getUser.js";
+import { parseId } from "../../utils/parseId.js";
+import { sendSuccess } from "../../utils/response.js";
+import { eventService } from "./event.service.js";
 
 export const eventController = {
   async create(req: Request, res: Response): Promise<void> {

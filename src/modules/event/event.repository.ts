@@ -1,5 +1,5 @@
-import type { Db } from "../../config/db";
-import type { CreateEventInput, UpdateEventInput } from "./event.validation";
+import type { Db } from "../../config/db.js";
+import type { CreateEventInput, UpdateEventInput } from "./event.validation.js";
 
 export interface EventRow {
   id: number;

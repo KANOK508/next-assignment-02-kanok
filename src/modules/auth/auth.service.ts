@@ -1,10 +1,10 @@
 import bcrypt from "bcryptjs";
 import jwt, { type SignOptions } from "jsonwebtoken";
-import { pool } from "../../config/db";
-import { env } from "../../config/env";
-import { AppError } from "../../utils/AppError";
-import { authRepository, type PublicUser } from "./auth.repository";
-import type { LoginInput, SignupInput } from "./auth.validation";
+import { pool } from "../../config/db.js";
+import { env } from "../../config/env.js";
+import { AppError } from "../../utils/AppError.js";
+import { authRepository, type PublicUser } from "./auth.repository.js";
+import type { LoginInput, SignupInput } from "./auth.validation.js";
 
 const SALT_ROUNDS = 10;
 

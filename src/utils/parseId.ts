@@ -1,4 +1,4 @@
-import { AppError } from "./AppError";
+import { AppError } from "./AppError.js";
 
 export const parseId = (value: unknown, field = "id"): number => {
   const raw = typeof value === "string" ? value : "";

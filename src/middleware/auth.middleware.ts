@@ -1,8 +1,8 @@
 import type { NextFunction, Request, Response } from "express";
 import jwt from "jsonwebtoken";
-import { env } from "../config/env";
-import type { Role } from "../types";
-import { AppError } from "../utils/AppError";
+import { env } from "../config/env.js";
+import type { Role } from "../types/index.js";
+import { AppError } from "../utils/AppError.js";
 
 const ROLES: Role[] = ["attendee", "organizer"];
 

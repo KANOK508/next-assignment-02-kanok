@@ -1,6 +1,6 @@
-import app from "./app";
-import { initDB } from "./config/db";
-import { env } from "./config/env";
+import app from "./app.js";
+import { initDB } from "./config/db.js";
+import { env } from "./config/env.js";
 
 if (!process.env.VERCEL) {
   initDB()

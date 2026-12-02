@@ -1,9 +1,9 @@
-import { pool, withTransaction } from "../../config/db";
-import type { AuthUser } from "../../types";
-import { AppError } from "../../utils/AppError";
-import { eventRepository } from "../event/event.repository";
-import { bookingRepository, type BookingRow } from "./booking.repository";
-import type { CreateBookingInput } from "./booking.validation";
+import { pool, withTransaction } from "../../config/db.js";
+import type { AuthUser } from "../../types/index.js";
+import { AppError } from "../../utils/AppError.js";
+import { eventRepository } from "../event/event.repository.js";
+import { bookingRepository, type BookingRow } from "./booking.repository.js";
+import type { CreateBookingInput } from "./booking.validation.js";
 
 export const bookingService = {
   create(user: AuthUser, input: CreateBookingInput): Promise<BookingRow> {

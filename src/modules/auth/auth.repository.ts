@@ -1,5 +1,5 @@
-import type { Db } from "../../config/db";
-import type { Role } from "../../types";
+import type { Db } from "../../config/db.js";
+import type { Role } from "../../types/index.js";
 
 export interface UserRow {
   id: number;
